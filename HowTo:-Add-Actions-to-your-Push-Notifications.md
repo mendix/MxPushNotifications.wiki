@@ -1,3 +1,7 @@
+Contributed by [Criccle](https://github.com/Criccle)
+
+---
+
 Add the following lines of code to your config.xml:
 
 ```
